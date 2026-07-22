@@ -1,0 +1,15 @@
+
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+.env
+
+.vscode/
+
+*.log
+
+*.sqlite3
+
+.ipynb_checkpoints/

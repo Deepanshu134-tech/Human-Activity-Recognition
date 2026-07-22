@@ -1,0 +1,7 @@
+mediapipe version: 0.10.9
+Basic import OK
+PoseLandmarker, PoseLandmarkerOptions, RunningMode OK
+Image ERROR: No module named 'mediapipe.tasks.python.vision.core.image'
+BaseOptions ERROR: cannot import name 'BaseOptions' from 'mediapipe.tasks.python.core' (C:\Users\DEEPANSHU\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\mediapipe\tasks\python\core\__init__.py)
+PoseLandmarksConnections OK (pose_landmarker)
+vision module ERROR: cannot import name 'python' from 'mediapipe.tasks.python' (C:\Users\DEEPANSHU\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\mediapipe\tasks\python\__init__.py)

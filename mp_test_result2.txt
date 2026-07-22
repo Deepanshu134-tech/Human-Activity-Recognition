@@ -1,0 +1,7 @@
+mp dir: C:\Users\DEEPANSHU\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\mediapipe\__init__.py
+pose_landmarker has Image: False
+image_utils ERROR: No module named 'mediapipe.tasks.python.vision.image_utils'
+core module ERROR: cannot import name 'python' from 'mediapipe.tasks.python' (C:\Users\DEEPANSHU\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\mediapipe\tasks\python\__init__.py)
+mp_tasks_py ERROR: cannot import name 'python' from 'mediapipe.tasks.python' (C:\Users\DEEPANSHU\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\mediapipe\tasks\python\__init__.py)
+_py dir: ['BaseOptions', 'audio', 'components', 'text', 'vision']
+vision module ERROR: cannot import name 'python' from 'mediapipe.tasks.python' (C:\Users\DEEPANSHU\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\LocalCache\local-packages\Python39\site-packages\mediapipe\tasks\python\__init__.py)

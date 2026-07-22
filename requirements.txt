@@ -1,0 +1,36 @@
+# Core
+streamlit>=1.28.0
+opencv-python>=4.8.0
+opencv-python-headless>=4.8.0
+numpy>=1.24.0
+pandas>=2.0.0
+
+# Visualization
+plotly>=5.15.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+Pillow>=10.0.0
+
+# Machine Learning
+scikit-learn>=1.3.0
+scipy>=1.11.0
+
+# Deep Learning (Optional - uncomment for training/prediction)
+# tensorflow>=2.13.0
+# keras>=2.13.0
+# torch>=2.0.0
+# torchvision>=0.15.0
+
+# Pose Estimation
+mediapipe>=0.10.0
+
+# Video/Audio
+av>=10.0.0
+imageio>=2.31.0
+imageio-ffmpeg>=0.4.0
+
+# Utilities
+tqdm>=4.66.0
+python-dotenv>=1.0.0
+pyyaml>=6.0
+
